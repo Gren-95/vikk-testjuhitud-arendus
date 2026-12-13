@@ -1,5 +1,25 @@
 # Testjuhitud Arendus - Task Management System
 
+Ülesannete haldussüsteemi kooliprojekt, mis on arendatud testjuhitult (TDD) koos Prisma ORM-i ja mockidega.
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?logo=jest&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+
+![Jesti väljund: 13 testi läbitud ja katvuse tabel](docs/screenshots/jest-testid.png)
+
+## Ekraanipildid
+
+![Istanbuli HTML-katvuse raport: kataloogide kaupa katvus](docs/screenshots/katvuse-raport.png)
+
+*HTML-katvuse raport (`npm run test:coverage`, fail `coverage/index.html`).*
+
+![TaskService.ts katvuse vaade: iga rea täitmiste arv ja katmata haru real 25](docs/screenshots/katvuse-raport-taskservice.png)
+
+*`TaskService.ts` rea tasemel: rohelised read on kaetud, kollane tähistab katmata haru.*
+
 ## Domeenikirjeldus
 
 See projekt on Task Management System (Ülesannete Haldussüsteem), mis võimaldab kasutajatel hallata oma ülesandeid. Süsteem toetab ülesannete loomist, staatuse muutmist ja üle aja läinud ülesannete leidmist.
